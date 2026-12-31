@@ -1,16 +1,39 @@
-## Hi there 👋
+Hey there! 👋 I’m Bhanu Partap Singh
 
-<!--
-**Bhanu6767/Bhanu6767** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 ECE Student at Sardar Beant Singh State University
+🤖 Learning AI & Machine Learning at Masai School
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🌱 Currently learning Python, SQL and Data Analytics.
+* 💻 Building practical projects using Machine Learning.
+* 📊 Interested in Data Science and AI.
+* 🚀 Always exploring new technologies and improving my skills.
+
+Technical Skills
+
+* Python
+* SQL
+* Machine Learning
+* Pandas
+* NumPy
+* Scikit-learn
+* Linear Regression
+
+My Projects
+
+* 🎬 Domestic Box Office Estimator
+* 🍔 Food Delivery Time and Late-Order Predictor
+* 🧭 ClearStep AI
+
+Currently Working On
+
+Improving my programming skills and building practical projects.
+
+Connect With Me
+
+* GitHub: Bhanu6767
+
+⸻
+
+⭐ Thanks for visiting my profile!
